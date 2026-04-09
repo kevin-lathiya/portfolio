@@ -129,12 +129,44 @@ body {
 
 /* Hero Section */
 .hero {
-    justify-content: center;
-    text-align: center;
+    text-align: left;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
 }
 
 .hero-content {
-    max-width: 800px;
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.anime-avatar {
+    max-width: 100%;
+    width: 400px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 10px 40px rgba(0, 210, 255, 0.15);
+    border: 2px solid var(--primary-blue);
+    animation: float 6s ease-in-out infinite;
+    object-fit: cover;
+    aspect-ratio: 1;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
 }
 
 .greeting {
@@ -332,4 +364,7 @@ footer {
     .about-stats { flex-direction: column; }
     .section { padding: 4rem 1.5rem; }
     .glass-card { padding: 2rem; }
+    .hero-container { flex-direction: column-reverse; text-align: center; gap: 2rem; }
+    .hero-content { align-items: center; display: flex; flex-direction: column; text-align: center; }
+    .anime-avatar { width: 280px; }
 }
